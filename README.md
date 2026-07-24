@@ -85,7 +85,7 @@ P300-Adaptive-BCI-Speller/
 
 ## Home Screen
 
-![GUI Home](assets/Screenshot(60).png)
+![GUI Home](assets/https://github.com/Sia147/P300-Adaptive-BCI-Speller/blob/main/assets/Screenshot%20(60).png)
 
 ---
 
