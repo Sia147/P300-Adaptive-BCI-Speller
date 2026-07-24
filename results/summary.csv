@@ -1,0 +1,12 @@
+Metric Category,Metric,Value,Raw Mean,Notes
+Ablation Study,Raw LDA Accuracy,100.00%,1.0,No xDAWN filtering
+Ablation Study,xDAWN + LDA Accuracy,98.67%,0.9866666666666667,Spatial filtering enabled
+Adaptive Threshold,Best Threshold,0.8,1.0,7.88 mean reps
+Epoch Classification,Single-Trial Accuracy,90.60%,0.906,Target vs Non-Target single flash
+Noise Robustness,Best SNR,3.0 dB,1.0,Accuracy = 100.00%
+Repetition Sweep,Best Repetition,8 Reps,1.0,Accuracy = 100.00%
+Resource Utilization,Adaptive Mean Repetitions,8.45 Reps,8.453333333333333,Reduced from fixed 15.0 reps
+Spelling Performance,Adaptive System Accuracy,100.00% ± 0.00%,1.0,Dynamic stopping enabled
+Spelling Performance,Fixed System Accuracy,100.00% ± 0.00%,1.0,Locked repetitions
+System Speed,Adaptive System ITR,19.14 bits/min,19.144872040505863,Bits per minute
+System Speed,Fixed System ITR,9.85 bits/min,9.847425710278864,Bits per minute
