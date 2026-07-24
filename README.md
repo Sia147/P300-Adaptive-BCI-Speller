@@ -91,13 +91,13 @@ P300-Adaptive-BCI-Speller/
 
 ## Character Prediction
 
-![Prediction](assets/Screenshot(61).png)
+![Prediction](assets/https://github.com/Sia147/P300-Adaptive-BCI-Speller/blob/main/assets/Screenshot%20(61).png)
 
 ---
 
 ## Final Output
 
-![Result](assets/Screenshot(64).png)
+![Result](assets/https://github.com/Sia147/P300-Adaptive-BCI-Speller/blob/main/assets/Screenshot%20(64).png)
 
 ---
 
