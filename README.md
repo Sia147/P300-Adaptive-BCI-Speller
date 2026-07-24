@@ -55,12 +55,11 @@ PDF Research Report
 P300-Adaptive-BCI-Speller/
 
 ├── assets/
-│   ├── gui_home.png
-│   ├── gui_prediction.png
-│   ├── gui_result.png
-│   ├── report_page1.png
-│   ├── report_graphs.png
-│   └── report_summary.png
+│   ├── Screenshot(60).png
+│   ├── Screenshot(61).png
+│   ├── Screenshot(64).png
+│   ├── Screenshot(65).png
+│   ├── Screenshot(66).png
 │
 ├── results/
 │   ├── figures/
@@ -86,19 +85,19 @@ P300-Adaptive-BCI-Speller/
 
 ## Home Screen
 
-![GUI Home](assets/gui_home.png)
+![GUI Home](assets/Screenshot(60).png)
 
 ---
 
 ## Character Prediction
 
-![Prediction](assets/gui_prediction.png)
+![Prediction](assets/Screenshot(61).png)
 
 ---
 
 ## Final Output
 
-![Result](assets/gui_result.png)
+![Result](assets/Screenshot(64).png)
 
 ---
 
