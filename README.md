@@ -85,19 +85,19 @@ P300-Adaptive-BCI-Speller/
 
 ## Home Screen
 
-![GUI Home](assets/https://github.com/Sia147/P300-Adaptive-BCI-Speller/main/assets/Screenshot%20(60).png)
+![GUI Home](assets/Screenshot%20(60).png)
 
 ---
 
 ## Character Prediction
 
-![Prediction](assets/https://github.com/Sia147/P300-Adaptive-BCI-Speller/main/assets/Screenshot%20(61).png)
+![Prediction](assets/Screenshot%20(61).png)
 
 ---
 
 ## Final Output
 
-![Result](assets/https://github.com/Sia147/P300-Adaptive-BCI-Speller/main/assets/Screenshot%20(64).png)
+![Result](assets/Screenshot%20(64).png)
 
 ---
 
