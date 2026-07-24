@@ -135,7 +135,7 @@ The visualization engine automatically generates a publication-style research re
 
 ## Report Preview
 
-![Report](assets/report_page1.png)
+![Report](assets/Screenshot%20(65).png)
 
 ---
 
