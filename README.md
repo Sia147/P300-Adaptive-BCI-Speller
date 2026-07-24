@@ -97,7 +97,7 @@ P300-Adaptive-BCI-Speller/
 
 ## Final Output
 
-![Result](assets/Screenshot%20(64).png)
+![Result](assets/Screenshot%20(63).png)
 
 ---
 
